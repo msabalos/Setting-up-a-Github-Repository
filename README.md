@@ -30,6 +30,10 @@ Steps you can take:
 - Focus on organisation
 - Always communicate with your team
 - Ensure that there's a proper, agreed upon workflow to ensure complete organization
-  
 
+## Helpful Learning Resources
+- freeCodeCamp
+- The Odin Project
+- MDN Web Docs
+- Pro Git book (free online)
 
