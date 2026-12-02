@@ -18,4 +18,5 @@ Step 3: Add the main files into the repository
 ## How do you optimize it for your team?
 Steps you can take:
 - Clearly divide workload between programmers/members
+- Create branches to organize files effectively
 - 
