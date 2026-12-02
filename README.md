@@ -21,10 +21,15 @@ Steps you can take:
    - Prevent direct pushes to the 'main' branch by requiring pull requests and approval before committing or merging.
    - Have the main programmers create branches instead of forks to keep the repository organized.
    - Turn on the setting to automatically delete merged branches (To avoid clutter and keep the repository organised)
+
 ### 2. Naming Conventions & Documentation
    - Create a templates for file names or pull requests for easy access (example: PULL_REQUEST_TEMPLATE or CharacterPortrait.png)
    - Add a README file that clearly explains the contents, purpose, and goals of the project.
 
+## Git Best Practices
+- Focus on organisation
+- Always communicate with your team
+- Ensure that there's a proper, agreed upon workflow to ensure complete organization
 
 ## Helpful Learning Resources
 - freeCodeCamp
