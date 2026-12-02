@@ -24,6 +24,11 @@ Steps you can take:
 ### 2. Naming Conventions & Documentation
    - Create a templates for file names or pull requests for easy access (example: PULL_REQUEST_TEMPLATE or CharacterPortrait.png)
    - Add a README file that clearly explains the contents, purpose, and goals of the project.
-  
 
+
+## Helpful Learning Resources
+- freeCodeCamp
+- The Odin Project
+- MDN Web Docs
+- Pro Git book (free online)
 
